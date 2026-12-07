@@ -1,5 +1,5 @@
-
 <?php
+
 $host = "localhost";
 $dbname = "zs_sport_ai";
 $username = "root";
