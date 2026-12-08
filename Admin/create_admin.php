@@ -1,3 +1,4 @@
+
 <?php
 
 require "db.php";
@@ -19,7 +20,7 @@ try {
     echo "Admin is aangemaakt!";
 
 } catch (PDOException $e) {
-    error_log($e->getMessage());
-    echo "Admin aanmaken is niet gelukt.";
+    echo "Fout: " . htmlspecialchars($e->getMessage());
 }
+
 
