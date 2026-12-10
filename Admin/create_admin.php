@@ -3,8 +3,8 @@
 
 require "db.php";
 
-$gebruikersnaam = "admin";
-$wachtwoord = password_hash("Admin123!", PASSWORD_DEFAULT);
+$gebruikersnaam = "Ali";
+$wachtwoord = password_hash("DLstart05052002", PASSWORD_DEFAULT);
 
 try {
     $sql = "INSERT INTO admins (gebruikersnaam, wachtwoord)
